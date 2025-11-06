@@ -1,6 +1,8 @@
 # LeRobot Tutorial with MuJoCo
 This repository contains minimal examples for collecting demonstration data and training (or fine-tuning) vision language action models on custom datasets. 
 
+https://github.com/jeongeun980906/lerobot-mujoco-tutorial
+
 ## Table of Contents
 - [:pencil: Installation](#installation)
 - [:mega: Updates and Plans](#updates--plans)
