@@ -19,7 +19,7 @@ https://github.com/jeongeun980906/lerobot-mujoco-tutorial
 ## Install 
 
 mujoco=3.1.6, torch 2.9.0
-teat on RTX4090 ubunut 24.04.2 Python 3.10.19 
+test on RTX4090 ubunut 24.04.2 Python 3.10.19 
 with venv 
 
 please see 
