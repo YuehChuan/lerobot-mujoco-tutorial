@@ -16,6 +16,18 @@ https://github.com/jeongeun980906/lerobot-mujoco-tutorial
 - [:bulb:8.Train and deploy smolvla](#8-train-and-deploy-smolvla)
 - [:pencil: Acknowledgements](#acknowledgements)
 
+## Install 
+
+mujoco=3.1.6, torch 2.9.0
+teat on RTX4090 ubunut 24.04.2 Python 3.10.19 
+with venv 
+
+please see 
+requirements-new.txt
+
+pip install -r requitements.txt
+
+
 ## Installation
 We have tested our environment on python 3.10. 
 
