@@ -25,8 +25,19 @@ with venv
 please see 
 requirements-new.txt
 
+python -m venv venv
+
+source venv/bin/activate
+
 pip install -r requitements.txt
 
+python collect_data.py
+
+python visualize_data.py
+
+python train.py
+
+python deploy.py
 
 ## Installation
 We have tested our environment on python 3.10. 
