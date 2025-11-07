@@ -29,7 +29,7 @@ python -m venv venv
 
 source venv/bin/activate
 
-pip install -r requitements.txt
+pip install -r requitements-new.txt
 
 python collect_data.py
 
